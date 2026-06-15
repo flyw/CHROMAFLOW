@@ -1,0 +1,6 @@
+{
+  "name": "Green Screen Video Background Replacer",
+  "description": "Upload a background image and a green screen video, real-time chroma keying with adjustable tolerance, and loop playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
